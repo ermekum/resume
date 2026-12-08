@@ -11,9 +11,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--fg);outline-offset:
 h1,h2,h3,p,dl,dd{margin:0}h1{font-size:clamp(2rem,6.6vw,4.35rem);line-height:1.02;letter-spacing:-.07em;max-width:16ch}
 .lede{margin-top:1.4rem;max-width:68ch;color:var(--text);font-size:clamp(.94rem,1.8vw,1.05rem)}
 .ai-note{margin-top:2rem;padding:1rem clamp(.8rem,2.4vw,1.35rem);border:1px solid var(--line);border-left:3px solid var(--fg);background:var(--surface)}
-.ai-note h2{margin-bottom:.55rem;font-size:1.04rem}.ai-note dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem 1.4rem}
+.ai-note h2{margin-bottom:.55rem;font-size:1.04rem}.ai-note dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem}.ai-note dl>div{min-width:0;padding:clamp(.65rem,1.35vw,.95rem);border:1px solid var(--line);border-radius:4px;background:var(--bg)}
 .ai-note dt{font-weight:700;font-size:.84rem}.ai-note dd{font-size:.83rem;color:var(--text);margin-top:.15rem}
-@media(max-width:640px){.ai-note dl{grid-template-columns:1fr}}
+@media(max-width:740px){.ai-note dl{grid-template-columns:1fr}}
 .block{padding:1.35rem 0 2.2rem;border-top:1px solid var(--line)}h2{font-size:clamp(1.12rem,2.9vw,1.5rem);line-height:1.35;margin-bottom:1.2rem}h2 span{color:var(--muted);font-size:.75em;font-weight:400}
 h3{font-size:1.1rem;line-height:1.4}.job{display:flex;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap;align-items:start}.job p,.langs{font-size:.84rem;color:var(--muted)}
 article+article{margin-top:1.65rem;padding-top:1.25rem;border-top:1px solid var(--line)}ul{color:var(--text);padding-left:1.2rem;margin:.75rem 0 0}li{margin:.44rem 0;max-width:79ch}
@@ -22,4 +22,3 @@ article+article{margin-top:1.65rem;padding-top:1.25rem;border-top:1px solid var(
 @media(max-width:640px){.frame{width:calc(100% - 1.6rem)}.stack div{grid-template-columns:1fr}}
 @media(max-width:540px){.bar{align-items:flex-start;flex-direction:column;gap:.45rem}.tools{align-self:flex-start}}
 @media print{header{position:static}.tools{display:none}.frame{width:auto}.block{break-inside:avoid}.intro{padding-top:1.3rem}}
-.ai-note dl>div:last-child{grid-column:1/-1}
